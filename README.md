@@ -155,14 +155,14 @@ Imagination           ███████████████████�
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kerrion786&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kerrion786&theme=tokyonight" alt="Profile summary"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kerrion786&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050505&title_color=2ec4b6&icon_color=2ec4b6&text_color=ffffff&rank_icon=github" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerrion786&layout=compact&theme=tokyonight&hide_border=true&bg_color=050505&title_color=2ec4b6&text_color=ffffff" alt="Top languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kerrion786&theme=tokyonight&hide_border=true&background=050505&ring=2EC4B6&fire=2EC4B6&currStreakLabel=2EC4B6" alt="Streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kerrion786&theme=tokyo-night&hide_border=true&bg_color=050505&color=2ec4b6&line=2ec4b6&point=ffffff" alt="Activity graph"/>
+<img src="https://ghchart.rshah.org/2ec4b6/Kerrion786" alt="Contribution chart"/>
 
 </div>
 
